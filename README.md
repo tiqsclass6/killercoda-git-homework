@@ -219,13 +219,6 @@ git reset HEAD
 
 ---
 
-If you want, I can also add:
-✔ A “Most Common Errors” version  
-✔ A “Quick Fix Commands Only” cheat sheet  
-✔ A beginner-friendly troubleshooting flowchart
-
----
-
 ## 📚 References
 
 Below are helpful resources to guide you through the KillerKoda Git homework and strengthen your understanding of Git fundamentals.
